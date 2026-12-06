@@ -34,6 +34,7 @@
     --color-stone-950: oklch(14.7% 0.004 49.25);
     --spacing: 0.25rem;
     --container-md: 28rem;
+    --container-6xl: 72rem;
     --text-lg: 1.125rem;
     --text-lg--line-height: calc(1.75 / 1.125);
     --text-xl: 1.25rem;
@@ -280,8 +281,8 @@
   .w-full {
     width: 100%;
   }
-  .max-w-\[1440px\] {
-    max-width: 1440px;
+  .max-w-6xl {
+    max-width: var(--container-6xl);
   }
   .max-w-md {
     max-width: var(--container-md);
@@ -433,6 +434,9 @@
   }
   .text-\[0\.7em\] {
     font-size: 0.7em;
+  }
+  .text-\[0\.9em\] {
+    font-size: 0.9em;
   }
   .text-\[0\.82em\] {
     font-size: 0.82em;
