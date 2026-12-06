@@ -23,6 +23,30 @@
   color: var(--color-stone-800);
 }
 
+/* Vertical rhythm for plain prose: write bare <p> and <ul>, no classes needed */
+@utility flow {
+  & > * + * {
+    margin-top: 1.25rem;
+  }
+
+  & > * + ul {
+    margin-top: 0.5rem;
+  }
+
+  & ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+
+  & li + li {
+    margin-top: 0.25rem;
+  }
+
+  & li::marker {
+    color: var(--color-stone-500);
+  }
+}
+
 @layer base {
   a {
     color: var(--color-stone-900);
