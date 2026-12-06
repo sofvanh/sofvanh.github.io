@@ -1,0 +1,71 @@
+/* Shared styles for link-preview images (1200×630). Render with: npm run og */
+@font-face {
+  font-family: 'Petrona';
+  font-weight: 100 900;
+  src: url(../public/fonts/petrona-normal-latin.woff2) format('woff2');
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 1200px;
+  height: 630px;
+}
+
+body {
+  font-family: 'Petrona', serif;
+  color: #292524;
+  background: #ffffff;
+  padding: 64px 88px 56px;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  margin-top: auto;
+  font-size: 112px;
+  font-weight: 450;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+}
+
+.tagline {
+  margin-top: 20px;
+  font-size: 46px;
+  font-weight: 350;
+  line-height: 1.25;
+  color: #44403c;
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 28px;
+  border-top: 1px solid #e7e5e4;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+footer img {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+}
+
+.name {
+  font-size: 40px;
+  font-weight: 450;
+  letter-spacing: 0.01em;
+}
+
+.url {
+  margin-left: auto;
+  font-size: 34px;
+  letter-spacing: 0.01em;
+  color: #78716c;
+}
