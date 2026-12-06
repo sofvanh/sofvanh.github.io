@@ -34,10 +34,6 @@
     --color-stone-950: oklch(14.7% 0.004 49.25);
     --spacing: 0.25rem;
     --container-md: 28rem;
-    --text-xs: 0.75rem;
-    --text-xs--line-height: calc(1 / 0.75);
-    --text-sm: 0.875rem;
-    --text-sm--line-height: calc(1.25 / 0.875);
     --text-lg: 1.125rem;
     --text-lg--line-height: calc(1.75 / 1.125);
     --text-xl: 1.25rem;
@@ -435,25 +431,17 @@
     font-size: var(--text-lg);
     line-height: var(--tw-leading, var(--text-lg--line-height));
   }
-  .text-sm {
-    font-size: var(--text-sm);
-    line-height: var(--tw-leading, var(--text-sm--line-height));
+  .text-\[0\.7em\] {
+    font-size: 0.7em;
   }
-  .text-xs {
-    font-size: var(--text-xs);
-    line-height: var(--tw-leading, var(--text-xs--line-height));
+  .text-\[0\.82em\] {
+    font-size: 0.82em;
   }
-  .text-\[0\.7rem\] {
-    font-size: 0.7rem;
+  .text-\[0\.85em\] {
+    font-size: 0.85em;
   }
-  .text-\[0\.82rem\] {
-    font-size: 0.82rem;
-  }
-  .text-\[0\.85rem\] {
-    font-size: 0.85rem;
-  }
-  .text-\[1\.05rem\] {
-    font-size: 1.05rem;
+  .text-\[1\.05em\] {
+    font-size: 1.05em;
   }
   .leading-\[1\.4\] {
     --tw-leading: 1.4;
@@ -749,6 +737,9 @@
   color: var(--color-stone-800);
 }
 @layer base {
+  body {
+    font-size: 1.125rem;
+  }
   a {
     color: var(--color-stone-900);
     text-decoration: underline;

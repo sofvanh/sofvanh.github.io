@@ -48,6 +48,10 @@
 }
 
 @layer base {
+  body {
+    font-size: 1.125rem; /* 18px */
+  }
+
   a {
     color: var(--color-stone-900);
     text-decoration: underline;
