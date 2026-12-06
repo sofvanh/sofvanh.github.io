@@ -397,6 +397,9 @@
   .bg-stone-50 {
     background-color: var(--color-stone-50);
   }
+  .bg-stone-800 {
+    background-color: var(--color-stone-800);
+  }
   .object-cover {
     object-fit: cover;
   }
@@ -536,6 +539,9 @@
     --tw-tracking: var(--tracking-wider);
     letter-spacing: var(--tracking-wider);
   }
+  .text-stone-50 {
+    color: var(--color-stone-50);
+  }
   .text-stone-500 {
     color: var(--color-stone-500);
   }
@@ -622,6 +628,13 @@
       @media (hover: hover) {
         --tw-grayscale: grayscale(0%);
         filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+      }
+    }
+  }
+  .hover\:bg-stone-700 {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--color-stone-700);
       }
     }
   }
