@@ -284,9 +284,6 @@
   .max-w-6xl {
     max-width: var(--container-6xl);
   }
-  .max-w-\[1440px\] {
-    max-width: 1440px;
-  }
   .max-w-md {
     max-width: var(--container-md);
   }
@@ -390,9 +387,6 @@
   }
   .border-stone-300 {
     border-color: var(--color-stone-300);
-  }
-  .border-stone-800 {
-    border-color: var(--color-stone-800);
   }
   .bg-stone-50 {
     background-color: var(--color-stone-50);
@@ -635,20 +629,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: var(--color-stone-700);
-      }
-    }
-  }
-  .hover\:bg-stone-800 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-stone-800);
-      }
-    }
-  }
-  .hover\:text-stone-50 {
-    &:hover {
-      @media (hover: hover) {
-        color: var(--color-stone-50);
       }
     }
   }
